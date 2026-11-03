@@ -23,5 +23,5 @@
   "MISCChannelCount": 0,
   "TriggerChannelCount": 0,
   "ElectricalStimulation": false,
-  "ElectricalStimulationParameters": "Not applicable. This is magnetic stimulation; TMS timing and parameters are described in *_events.tsv and *_nibs.tsv/json files."
+  "ElectricalStimulationParameters": "This recording includes magnetic stimulation (TMS), not electrical stimulation. TMS pulse timing is provided in the corresponding events.tsv file. Participant-level stimulation intensity, resting motor threshold, and site-specific stimulation parameters are provided in participants.tsv."
 }
