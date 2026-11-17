@@ -2,68 +2,102 @@
   "TaskName": "StopSignal",
   "Columns": {
     "participant_id": {
-      "Description": "BIDS participant identifier"
+      "Description": "BIDS participant identifier (sub-XXX)."
     },
     "block": {
-      "Description": "Block index or name from task"
+      "Description": "Original numeric Inquisit test-block number. Experimental blocks are numbered 2, 3, and 4."
     },
     "trial_index": {
-      "Description": "Within-subject sequential trial index (after filtering practice)"
+      "Description": "Original Inquisit trial number within the corresponding test block. This index resets between blocks and may not start at 1."
     },
     "trial_type": {
-      "Description": "\"go\" or \"stop\""
+      "Description": "Experimental trial type, derived from original Inquisit trialcode.",
+      "Levels": {
+        "go": "No stop signal (nstrial).",
+        "stop": "Stop-signal trial (sstrial)."
+      }
     },
     "stop_signal": {
-      "Description": "Presence of stop-signal (0/1)"
+      "Description": "Presence of the stop signal: 1 = stop trial, 0 = go trial.",
+      "Levels": {
+        "0": "Go trial.",
+        "1": "Stop trial."
+      }
     },
     "response": {
-      "Description": "Raw response code/label from Inquisit"
+      "Description": "Original Inquisit response code, including 0 for no response. Nonzero values retain the original response key codes."
     },
     "rt": {
-      "Description": "Response time",
+      "Description": "Recorded Inquisit response latency, converted from milliseconds to seconds. A value of 0 on no-response trials is not a measured reaction time.",
       "Units": "s"
     },
     "ssd": {
-      "Description": "Stop-signal delay",
+      "Description": "Stop-signal delay, converted from Inquisit milliseconds to seconds. On Go trials, 0 indicates no stop signal was presented.",
       "Units": "s"
     },
     "correct": {
-      "Description": "Task-defined correctness (0/1) where available"
+      "Description": "Original Inquisit values.correct code: 2 = correct Go response or successful stop inhibition; 0 = incorrect Go response or failed stop inhibition. This field is coded 0/2, not 0/1.",
+      "Levels": {
+        "0": "Incorrect trial.",
+        "2": "Correct trial."
+      }
     },
     "stop_success": {
-      "Description": "For stop trials: 1 = successful inhibition (no response), 0 = response occurred"
+      "Description": "For Stop trials, 1 = successful inhibition (no response) and 0 = unsuccessful inhibition (response). Go trials are coded 0 but this is not an inhibition failure.",
+      "Levels": {
+        "0": "Failed inhibition on a Stop trial, or not applicable on a Go trial.",
+        "1": "Successful inhibition on a Stop trial."
+      }
     }
   },
   "participant_id": {
-    "Description": "BIDS participant identifier"
+    "Description": "BIDS participant identifier (sub-XXX)."
   },
   "block": {
-    "Description": "Block index or name from task"
+    "Description": "Original numeric Inquisit test-block number. Experimental blocks are numbered 2, 3, and 4."
   },
   "trial_index": {
-    "Description": "Within-subject sequential trial index (after filtering practice)"
+    "Description": "Original Inquisit trial number within the corresponding test block. This index resets between blocks and may not start at 1."
   },
   "trial_type": {
-    "Description": "\"go\" or \"stop\""
+    "Description": "Experimental trial type, derived from original Inquisit trialcode.",
+    "Levels": {
+      "go": "No stop signal (nstrial).",
+      "stop": "Stop-signal trial (sstrial)."
+    }
   },
   "stop_signal": {
-    "Description": "Presence of stop-signal (0/1)"
+    "Description": "Presence of the stop signal: 1 = stop trial, 0 = go trial.",
+    "Levels": {
+      "0": "Go trial.",
+      "1": "Stop trial."
+    }
   },
   "response": {
-    "Description": "Raw response code/label from Inquisit"
+    "Description": "Original Inquisit response code, including 0 for no response. Nonzero values retain the original response key codes."
   },
   "rt": {
-    "Description": "Response time",
+    "Description": "Recorded Inquisit response latency, converted from milliseconds to seconds. A value of 0 on no-response trials is not a measured reaction time.",
     "Units": "s"
   },
   "ssd": {
-    "Description": "Stop-signal delay",
+    "Description": "Stop-signal delay, converted from Inquisit milliseconds to seconds. On Go trials, 0 indicates no stop signal was presented.",
     "Units": "s"
   },
   "correct": {
-    "Description": "Task-defined correctness (0/1) where available"
+    "Description": "Original Inquisit values.correct code: 2 = correct Go response or successful stop inhibition; 0 = incorrect Go response or failed stop inhibition. This field is coded 0/2, not 0/1.",
+    "Levels": {
+      "0": "Incorrect trial.",
+      "2": "Correct trial."
+    }
   },
   "stop_success": {
-    "Description": "For stop trials: 1 = successful inhibition (no response), 0 = response occurred"
-  }
+    "Description": "For Stop trials, 1 = successful inhibition (no response) and 0 = unsuccessful inhibition (response). Go trials are coded 0 but this is not an inhibition failure.",
+    "Levels": {
+      "0": "Failed inhibition on a Stop trial, or not applicable on a Go trial.",
+      "1": "Successful inhibition on a Stop trial."
+    }
+  },
+  "TaskStructure": "Three experimental test blocks (blocks 2–4), 64 trials each; 192 trials total: 144 Go and 48 Stop. Practice and non-trial placeholder events are not included in the TSV.",
+  "ScoringNotes": "The original Inquisit correctness field has values 2 (correct) and 0 (incorrect). Stop-success values apply only to Stop trials; a value of 0 on Go trials means not applicable."
 }

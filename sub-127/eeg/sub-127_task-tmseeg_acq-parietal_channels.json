@@ -8,12 +8,6 @@
   "units": {
     "Description": "Physical unit of the channel data."
   },
-  "low_cutoff": {
-    "Description": "Low cutoff frequency of acquisition filter if known."
-  },
-  "high_cutoff": {
-    "Description": "High cutoff frequency of acquisition filter if known."
-  },
   "reference": {
     "Description": "Reference used for this channel."
   },

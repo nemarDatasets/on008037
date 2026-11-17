@@ -1,5 +1,4 @@
 participant_id	block	trial_index	trial_type	stop_signal	response	rt	ssd	correct	stop_success
-sub-103	n/a	n/a	go	0	n/a	n/a	n/a	n/a	0
 sub-103	2	3	go	0	37	0.467	0	2	0
 sub-103	2	4	stop	1	32	0.433	0.25	0	0
 sub-103	2	5	go	0	32	0.564	0	2	0

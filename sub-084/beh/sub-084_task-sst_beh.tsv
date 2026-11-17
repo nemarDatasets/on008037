@@ -191,4 +191,3 @@ sub-084	4	63	stop	1	0	0	0.1	2	1
 sub-084	4	64	stop	1	0	0	0.15	2	1
 sub-084	4	65	stop	1	0	0	0.2	2	1
 sub-084	4	66	go	0	32	0.346	0	2	0
-sub-084	n/a	n/a	go	0	n/a	n/a	n/a	n/a	0

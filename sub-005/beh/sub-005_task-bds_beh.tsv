@@ -1,2 +1,16 @@
 trial_index	blockcode	trialcode	span_length	stimulus	correct_response	response	error_count	mean_length	mean_span
-1	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a	n/a
+3	backward_block	b_trial2	2	78	87	87	0	2	0
+4	backward_block	b_trial3	3	945	549	549	0	3	0
+5	backward_block	b_trial4	4	2351	1532	1532	0	4	0
+6	backward_block	b_trial5	5	98472	27489	27489	0	5	0
+7	backward_block	b_trial6	6	745932	239547	239247	1	5	0
+8	backward_block	b_trial6	6	627934	439726	439726	1	6	0
+9	backward_block	b_trial7	7	8721539	9351278	9351947	1	6	0
+10	backward_block	b_trial7	7	9438261	1628349	1628189	2	6	0
+11	backward_block	b_trial6	6	759436	634957	643179	1	6	0
+12	backward_block	b_trial6	6	291536	635192	653129	2	6	0
+13	backward_block	b_trial5	5	42759	95724	95724	0	6	0
+14	backward_block	b_trial6	6	697854	458796	458796	0	6	0
+15	backward_block	b_trial7	7	2538967	7698352	7698352	0	7	0
+16	backward_block	b_trial8	8	37162845	54826173	1567541	1	7	0
+17	backward_block	b_exit	8	37162845	54826173	1567541	0	7	6.2333333333333333925

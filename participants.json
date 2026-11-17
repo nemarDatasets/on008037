@@ -2,6 +2,14 @@
   "participant_id": {
     "Description": "Unique participant identifier."
   },
+  "recruitment_source": {
+    "Description": "Recruitment source for the present study.",
+    "Levels": {
+      "GOC": "Genetics of Cognition study.",
+      "MBBP": "Monash Brain Behaviour Project.",
+      "GWM": "Newly recruited for the present study."
+    }
+  },
   "age": {
     "Description": "Age of the participant.",
     "Units": "years"
@@ -18,6 +26,13 @@
   },
   "smoker": {
     "Description": "Smoking status reported by the participant."
+  },
+  "cognitive_protocol": {
+    "Description": "Cognitive battery protocol, indicating whether tasks were completed in the present study or partly during earlier MBBP participation.",
+    "Levels": {
+      "full": "Full 11-task cognitive battery completed in the present study.",
+      "partial_MBBP": "Backwards Digit Span, Go/No-Go, Symmetry Span, Simon Task, and Operation Span were completed in MBBP. Bar Task, Colour Task, Orientation Task, 2-back Task, Symbol Search, and Stop-Signal Task were completed in the present study."
+    }
   },
   "eeg_cap_size": {
     "Description": "EEG cap size used during EEG recording."
@@ -192,5 +207,86 @@
   },
   "WhiteNoise": {
     "Description": "The intensity of white noise used during the session (percentage of maximum volume)."
+  },
+  "Prefrontal_CoilOrientation_m0n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n0) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m0n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n1) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m0n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n2) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m1n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n0) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m1n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n1) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m1n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n2) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m2n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n0) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m2n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n1) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m2n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n2) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m0n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n0) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m0n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n1) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m0n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n2) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m1n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n0) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m1n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n1) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m1n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n2) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m2n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n0) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m2n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n1) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m2n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n2) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m0n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n0) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m0n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n1) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m0n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n2) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m1n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n0) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m1n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n1) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m1n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n2) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m2n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n0) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m2n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n1) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m2n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n2) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
   }
 }

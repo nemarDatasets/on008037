@@ -1,20 +1,23 @@
 {
   "BIDSVersion": "1.9.0",
   "TaskName": "opn",
-  "LongName": "Operation Span (OSPAN) \u2013 dual-task letters + math (Inquisit 5)",
+  "LongName": "Operation Span (OSPAN) – dual-task letters + math (Inquisit 5)",
   "Instructions": "Remember letters in order. Between letters, evaluate math statements as TRUE or FALSE. At recall, select letters in the order presented.",
-  "TaskDescription": "Operation span task combining letter memoranda with intervening math verification trials. Participants viewed and remembered letters, completed math true/false decisions, and then recalled the letters in serial order. Set sizes ranged from 3 to 7 items.",
+  "TaskDescription": "Operation Span task combining serial letter memorisation with intervening true/false mathematics judgements. The standard experimental phase consists of 15 memory sets (three at each load of 3, 4, 5, 6, and 7 letters), presented in varying order. The behavioural event tables also retain practice events at load 2 and, in some recordings, load 3. The recorded data include one incomplete experimental recording (sub-142: 13 of 15 experimental memory sets). The block_type variable identifies the practice and experimental blocks for individual events using the original Inquisit blockcode.",
   "Columns": {
     "subject": {
       "Description": "Numeric subject identifier for this dataset"
     },
     "phase": {
-      "Description": "Task phase/event",
+      "Description": "Event type/phase of the Operation Span task. Letter and combined-math events can occur in either practice or experimental blocks; phase alone does not uniquely identify the block.",
       "Levels": {
-        "show_letter": "Letter presentation",
-        "recall_letter": "Recall screen",
-        "show_math": "Math statement on screen",
-        "solve_math": "TRUE/FALSE decision on the statement"
+        "show_letter": "Presentation of a letter to remember (practice or experimental)",
+        "recall_letter": "Selection of a letter during sequence recall (practice or experimental)",
+        "show_math": "Presentation of a mathematics problem in combined practice or experimental phase",
+        "solve_math": "Response to a mathematics verification problem in combined practice or experimental phase",
+        "letter_feedback": "Feedback at the end of a letter-memory set (practice or experimental)",
+        "prac_show_math": "Presentation of a mathematics problem in mathematics-only practice",
+        "prac_solve_math": "Response to a mathematics problem in mathematics-only practice"
       }
     },
     "load": {
@@ -31,17 +34,7 @@
       "Description": "Equation string displayed during show_math"
     },
     "math_true_answer": {
-      "Description": "Ground-truth correctness of the equation (1=true, 0=false)",
-      "Levels": [
-        {
-          "Code": 1,
-          "Label": "true"
-        },
-        {
-          "Code": 0,
-          "Label": "false"
-        }
-      ]
+      "Description": "Numerical solution of the arithmetic expression in math_problem; not a binary true/false label. Non-mathematics event rows may contain placeholder values."
     },
     "math_decision": {
       "Description": "Participant decision during solve_math",
@@ -51,7 +44,7 @@
       }
     },
     "math_accuracy": {
-      "Description": "Per-trial math accuracy",
+      "Description": "Running mathematics-judgement accuracy recorded by the task software, expressed as a percentage (0 to 100), rather than binary correctness of this event. Use accuracy for event-level correctness where applicable.",
       "Units": "percent"
     },
     "accuracy": {
@@ -70,6 +63,15 @@
     "rt": {
       "Description": "Latency for the event",
       "Units": "ms"
+    },
+    "block_type": {
+      "Description": "Practice or experimental block to which this event belongs, recovered by matching each BIDS event to the original Inquisit blockcode. Block membership cannot be inferred reliably from memory load alone.",
+      "Levels": {
+        "practice_letter": "Letter-only practice (original Inquisit blockcode PracLetter)",
+        "practice_math": "Mathematics-only practice (original blockcode PracMath)",
+        "practice_combined": "Combined letter and mathematics practice (original blockcode PracBoth)",
+        "experimental": "Experimental letter-memory and mathematics task (original blockcode TestBoth)"
+      }
     }
   },
   "ConverterName": "opn_beh2bids_selected",
@@ -78,7 +80,16 @@
     "Description": "Numeric subject identifier for this dataset"
   },
   "phase": {
-    "Description": "Operation span task phase, such as letter presentation, math decision, feedback, or recall phase."
+    "Description": "Event type/phase of the Operation Span task. Letter and combined-math events can occur in either practice or experimental blocks; phase alone does not uniquely identify the block.",
+    "Levels": {
+      "show_letter": "Presentation of a letter to remember (practice or experimental)",
+      "recall_letter": "Selection of a letter during sequence recall (practice or experimental)",
+      "show_math": "Presentation of a mathematics problem in combined practice or experimental phase",
+      "solve_math": "Response to a mathematics verification problem in combined practice or experimental phase",
+      "letter_feedback": "Feedback at the end of a letter-memory set (practice or experimental)",
+      "prac_show_math": "Presentation of a mathematics problem in mathematics-only practice",
+      "prac_solve_math": "Response to a mathematics problem in mathematics-only practice"
+    }
   },
   "load": {
     "Description": "Set size (number of letters in the current sequence)",
@@ -94,7 +105,7 @@
     "Description": "Equation string displayed during show_math"
   },
   "math_true_answer": {
-    "Description": "Correct numerical answer to the math problem."
+    "Description": "Numerical solution of the arithmetic expression in math_problem; not a binary true/false label. Non-mathematics event rows may contain placeholder values."
   },
   "math_decision": {
     "Description": "Participant decision during solve_math",
@@ -104,7 +115,7 @@
     }
   },
   "math_accuracy": {
-    "Description": "Per-trial math accuracy",
+    "Description": "Running mathematics-judgement accuracy recorded by the task software, expressed as a percentage (0 to 100), rather than binary correctness of this event. Use accuracy for event-level correctness where applicable.",
     "Units": "percent"
   },
   "accuracy": {
@@ -123,5 +134,14 @@
   "rt": {
     "Description": "Latency for the event",
     "Units": "ms"
+  },
+  "block_type": {
+    "Description": "Practice or experimental block to which this event belongs, recovered by matching each BIDS event to the original Inquisit blockcode. Block membership cannot be inferred reliably from memory load alone.",
+    "Levels": {
+      "practice_letter": "Letter-only practice (original Inquisit blockcode PracLetter)",
+      "practice_math": "Mathematics-only practice (original blockcode PracMath)",
+      "practice_combined": "Combined letter and mathematics practice (original blockcode PracBoth)",
+      "experimental": "Experimental letter-memory and mathematics task (original blockcode TestBoth)"
+    }
   }
 }
