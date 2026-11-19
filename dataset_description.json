@@ -1,28 +1,32 @@
 {
-  "Name": "The neural dynamics of working memory and transcranial magnetic stimulation",
-  "BIDSVersion": "1.11.1",
-  "DatasetType": "raw",
-  "License": "CC-BY-4.0",
-  "Authors": [
-    "Mana Biabani",
-    "Nigel C. Rogasch"
-  ],
-  "Keywords": [
-    "EEG",
-    "TMS-EEG",
-    "working memory",
-    "transcranial magnetic stimulation",
-    "BIDS",
-    "NIBS-BIDS"
-  ],
-  "EthicsApprovals": [
-    "12723"
-  ],
-  "GeneratedBy": [
-    {
-      "Name": "convert_TMS_EEG_to_BIDS_noNIBSfolder_V2",
-      "Version": "3.1",
-      "Description": "MATLAB converter for TMS-EEG EEGLAB data into BIDS EEG with NIBS metadata stored in eeg/."
-    }
-  ]
+    "Name": "The neural dynamics of working memory and transcranial magnetic stimulation",
+    "BIDSVersion": "1.11.1",
+    "DatasetType": "raw",
+    "License": "CC0",
+    "Authors": [
+        "Mana Biabani",
+        "Nigel C. Rogasch"
+    ],
+    "Keywords": [
+        "EEG",
+        "TMS-EEG",
+        "working memory",
+        "transcranial magnetic stimulation",
+        "BIDS",
+        "NIBS-BIDS"
+    ],
+    "EthicsApprovals": [
+        "12723"
+    ],
+    "GeneratedBy": [
+        {
+            "Name": "convert_TMS_EEG_to_BIDS_noNIBSfolder_V2",
+            "Version": "3.1",
+            "Description": "MATLAB converter for TMS-EEG EEGLAB data into BIDS EEG with NIBS metadata stored in eeg/."
+        }
+    ],
+    "Funding": [
+        "Australian Research Council Discovery Project [DP170100738]",
+        "Australian Research Council DECRA [DE180100741]"
+    ]
 }
