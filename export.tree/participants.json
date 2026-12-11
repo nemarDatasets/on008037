@@ -1,0 +1,292 @@
+{
+  "participant_id": {
+    "Description": "Unique participant identifier."
+  },
+  "recruitment_source": {
+    "Description": "Recruitment source for the present study.",
+    "Levels": {
+      "GOC": "Genetics of Cognition study.",
+      "MBBP": "Monash Brain Behaviour Project.",
+      "GWM": "Newly recruited for the present study."
+    }
+  },
+  "age": {
+    "Description": "Age of the participant.",
+    "Units": "years"
+  },
+  "sex": {
+    "Description": "Sex of the participant.",
+    "Levels": {
+      "male": "male",
+      "female": "female"
+    }
+  },
+  "education": {
+    "Description": "Highest education level reported by the participant."
+  },
+  "smoker": {
+    "Description": "Smoking status reported by the participant."
+  },
+  "cognitive_protocol": {
+    "Description": "Cognitive battery protocol, indicating whether tasks were completed in the present study or partly during earlier MBBP participation.",
+    "Levels": {
+      "full": "Full 11-task cognitive battery completed in the present study.",
+      "partial_MBBP": "Backwards Digit Span, Go/No-Go, Symmetry Span, Simon Task, and Operation Span were completed in MBBP. Bar Task, Colour Task, Orientation Task, 2-back Task, Symbol Search, and Stop-Signal Task were completed in the present study."
+    }
+  },
+  "eeg_cap_size": {
+    "Description": "EEG cap size used during EEG recording."
+  },
+  "RMT": {
+    "Description": "Resting motor threshold measured over primary motor cortex.",
+    "Units": "% MSO"
+  },
+  "Intensity-percentageOfRmt": {
+    "Description": "Nominal TMS intensity as a percentage of the coil-to-cortex-distance-adjusted resting motor threshold.",
+    "Units": "%",
+    "Levels": {
+      "100": "100% of distance-adjusted RMT",
+      "120": "120% of distance-adjusted RMT"
+    }
+  },
+  "Premotor_conditionOrder": {
+    "Description": "Order of conditions for the premotor area."
+  },
+  "Prefrontal_conditionOrder": {
+    "Description": "Order of conditions for the prefrontal area."
+  },
+  "Parietal_conditionOrder": {
+    "Description": "Order of conditions for the parietal area."
+  },
+  "Shoulder_conditionOrder": {
+    "Description": "Order of conditions for the shoulder."
+  },
+  "Premotor_Coordinate_x": {
+    "Description": "X coordinate of the premotor cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Premotor_Coordinate_y": {
+    "Description": "Y coordinate of the premotor cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Premotor_Coordinate_z": {
+    "Description": "Z coordinate of the premotor cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Prefrontal_Coordinate_x": {
+    "Description": "X coordinate of the prefrontal cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Prefrontal_Coordinate_y": {
+    "Description": "Y coordinate of the prefrontal cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Prefrontal_Coordinate_z": {
+    "Description": "Z coordinate of the prefrontal cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Parietal_Coordinate_x": {
+    "Description": "X coordinate of the posterior parietal cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Parietal_Coordinate_y": {
+    "Description": "Y coordinate of the posterior parietal cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Parietal_Coordinate_z": {
+    "Description": "Z coordinate of the posterior parietal cortex stimulation target in MNI space.",
+    "Units": "mm",
+    "CoordinateSystem": "MNI"
+  },
+  "Premotor_scalp2CortexDistance": {
+    "Description": "Distance from scalp to cortex in the premotor area (mm).",
+    "Units": "mm"
+  },
+  "Prefrontal_scalp2CortexDistance": {
+    "Description": "Distance from scalp to cortex in the prefrontal area (mm).",
+    "Units": "mm"
+  },
+  "Parietal_scalp2CortexDistance": {
+    "Description": "Distance from scalp to cortex in the parietal area (mm).",
+    "Units": "mm"
+  },
+  "M1_scalp2CortexDistance": {
+    "Description": "Distance from scalp to cortex in the primary motor cortex (mm).",
+    "Units": "mm"
+  },
+  "Premotor_TMS_Intensity": {
+    "Description": "Stimulator output during stimulation of the premotor cortex.",
+    "Units": "% MSO"
+  },
+  "Prefrontal_TMS_Intensity": {
+    "Description": "Stimulator output during stimulation of the prefrontal cortex.",
+    "Units": "% MSO"
+  },
+  "Parietal_TMS_Intensity": {
+    "Description": "Stimulator output during stimulation of the posterior parietal cortex.",
+    "Units": "% MSO"
+  },
+  "Shoulder_TMS_Intensity": {
+    "Description": "Stimulator output during stimulation of the shoulder control site.",
+    "Units": "% MSO"
+  },
+  "PremotorDiDt": {
+    "Description": "Rate of change of coil current during stimulation of the premotor cortex.",
+    "Units": "A/us"
+  },
+  "PrefrontalDiDt": {
+    "Description": "Rate of change of coil current during stimulation of the prefrontal cortex.",
+    "Units": "A/us"
+  },
+  "ParietalDiDt": {
+    "Description": "Rate of change of coil current during stimulation of the posterior parietal cortex.",
+    "Units": "A/us"
+  },
+  "ShoulderDiDt": {
+    "Description": "Rate of change of coil current during stimulation of the shoulder control site.",
+    "Units": "A/us"
+  },
+  "Premotor_discomfortRate": {
+    "Description": "Discomfort rating for the premotor area (on a scale of 0 to 10)."
+  },
+  "Prefrontal_discomfortRate": {
+    "Description": "Discomfort rating for the prefrontal area (on a scale of 0 to 10)."
+  },
+  "Parietal_discomfortRate": {
+    "Description": "Discomfort rating for the parietal area (on a scale of 0 to 10)."
+  },
+  "Shoulder_discomfortRate": {
+    "Description": "Discomfort rating for the shoulder area (on a scale of 0 to 10)."
+  },
+  "Premotor_painRate": {
+    "Description": "Pain rating for the premotor area (on a scale of 0 to 10).."
+  },
+  "Prefrontal_painRate": {
+    "Description": "Pain rating for the prefrontal area (on a scale of 0 to 10)."
+  },
+  "Parietal_painRate": {
+    "Description": "Pain rating for the parietal area (on a scale of 0 to 10)."
+  },
+  "Shoulder_painRate": {
+    "Description": "Pain rating for the shoulder area (on a scale of 0 to 10)."
+  },
+  "Premotor_muscleTwitchRate": {
+    "Description": "Muscle twitch rating for the premotor area (on a scale of 0 to 10)."
+  },
+  "Prefrontal_muscleTwitchRate": {
+    "Description": "Muscle twitch rating for the prefrontal area (on a scale of 0 to 10)."
+  },
+  "Parietal_muscleTwitchRate": {
+    "Description": "Muscle twitch rating for the parietal area (on a scale of 0 to 10)."
+  },
+  "Shoulder_muscleTwitchRate": {
+    "Description": "Muscle twitch rating for the shoulder area (on a scale of 0 to 10)."
+  },
+  "Premotor_clickSoundRate": {
+    "Description": "Click sound rating for the premotor area (on a scale of 0 to 10)."
+  },
+  "Prefrontal_clickSoundRate": {
+    "Description": "Click sound rating for the prefrontal area (on a scale of 0 to 10)."
+  },
+  "Parietal_clickSoundRate": {
+    "Description": "Click sound rating for the parietal area (on a scale of 0 to 10)."
+  },
+  "Shoulder_clickSoundRate": {
+    "Description": "Click sound rating for the shoulder area (on a scale of 0 to 10)."
+  },
+  "DistanceFromScreen": {
+    "Description": "Distance of the participant from the screen (cm)."
+  },
+  "WhiteNoise": {
+    "Description": "The intensity of white noise used during the session (percentage of maximum volume)."
+  },
+  "Prefrontal_CoilOrientation_m0n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n0) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m0n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n1) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m0n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n2) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m1n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n0) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m1n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n1) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m1n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n2) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m2n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n0) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m2n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n1) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Prefrontal_CoilOrientation_m2n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n2) for the prefrontal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m0n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n0) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m0n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n1) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m0n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n2) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m1n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n0) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m1n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n1) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m1n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n2) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m2n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n0) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m2n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n1) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Premotor_CoilOrientation_m2n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n2) for the premotor stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m0n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n0) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m0n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n1) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m0n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m0n2) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m1n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n0) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m1n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n1) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m1n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m1n2) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m2n0": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n0) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m2n1": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n1) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  },
+  "Parietal_CoilOrientation_m2n2": {
+    "Description": "Brainsight-recorded coil orientation matrix element (m2n2) for the parietal stimulation site. The values are matrix elements, not coil angles in degrees."
+  }
+}

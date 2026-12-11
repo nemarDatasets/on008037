@@ -1,0 +1,8 @@
+1.0.2 2026-11-22
+  - Behavioural data updated.
+  - Participant-level metadata expanded.
+  - BIDS metadata and documentation improved.
+1.0.1 2026-10-07
+  - Added missing TMS-EEG data and updated acknowledgement/reference information.
+1.0.0 2026-07-09
+  - v1

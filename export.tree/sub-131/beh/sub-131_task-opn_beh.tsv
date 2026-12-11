@@ -1,0 +1,409 @@
+subject	phase	load	letter_shown	recalled_letters	math_problem	math_true_answer	math_decision	math_accuracy	accuracy	rt	block_type
+131	show_letter	2	F	n/a	0	0	n/a	0	0	800	practice_letter
+131	show_letter	2	P	n/a	0	0	n/a	0	0	800	practice_letter
+131	recall_letter	2	P	F	0	0	n/a	0	0	2465	practice_letter
+131	recall_letter	2	P	FP	0	0	n/a	0	0	2120	practice_letter
+131	recall_letter	2	P	FP	0	0	n/a	0	0	2988	practice_letter
+131	letter_feedback	2	P	FP	0	0	n/a	0	0	1500	practice_letter
+131	show_letter	2	Q	n/a	0	0	n/a	0	0	800	practice_letter
+131	show_letter	2	J	n/a	0	0	n/a	0	0	800	practice_letter
+131	recall_letter	2	J	Q	0	0	n/a	0	0	1619	practice_letter
+131	recall_letter	2	J	QJ	0	0	n/a	0	0	2868	practice_letter
+131	recall_letter	2	J	QJ	0	0	n/a	0	0	1515	practice_letter
+131	letter_feedback	2	J	QJ	0	0	n/a	0	0	1500	practice_letter
+131	show_letter	3	H	n/a	0	0	n/a	0	0	800	practice_letter
+131	show_letter	3	K	n/a	0	0	n/a	0	0	800	practice_letter
+131	show_letter	3	T	n/a	0	0	n/a	0	0	800	practice_letter
+131	recall_letter	3	T	H	0	0	n/a	0	0	1844	practice_letter
+131	recall_letter	3	T	HK	0	0	n/a	0	0	739	practice_letter
+131	recall_letter	3	T	HKT	0	0	n/a	0	0	807	practice_letter
+131	recall_letter	3	T	HKT	0	0	n/a	0	0	831	practice_letter
+131	letter_feedback	3	T	HKT	0	0	n/a	0	0	1500	practice_letter
+131	show_letter	3	S	n/a	0	0	n/a	0	0	800	practice_letter
+131	show_letter	3	N	n/a	0	0	n/a	0	0	800	practice_letter
+131	show_letter	3	R	n/a	0	0	n/a	0	0	800	practice_letter
+131	recall_letter	3	R	S	0	0	n/a	0	0	1812	practice_letter
+131	recall_letter	3	R	SN	0	0	n/a	0	0	1276	practice_letter
+131	recall_letter	3	R	SNR	0	0	n/a	0	0	715	practice_letter
+131	recall_letter	3	R	SNR	0	0	n/a	0	0	1839	practice_letter
+131	letter_feedback	3	R	SNR	0	0	n/a	0	0	1500	practice_letter
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	7633	practice_math
+131	prac_solve_math	3	R	SNR	0	0	false	0	0	2254	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	5449	practice_math
+131	prac_solve_math	3	R	SNR	0	0	true	0	1	1726	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	3678	practice_math
+131	prac_solve_math	3	R	SNR	0	0	true	0	1	1376	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	5951	practice_math
+131	prac_solve_math	3	R	SNR	0	0	false	0	1	1438	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	3265	practice_math
+131	prac_solve_math	3	R	SNR	0	0	false	0	1	1828	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	3736	practice_math
+131	prac_solve_math	3	R	SNR	0	0	false	0	1	2393	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	3086	practice_math
+131	prac_solve_math	3	R	SNR	0	0	true	0	1	824	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	6740	practice_math
+131	prac_solve_math	3	R	SNR	0	0	false	0	1	1165	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	3067	practice_math
+131	prac_solve_math	3	R	SNR	0	0	false	0	1	1822	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	2258	practice_math
+131	prac_solve_math	3	R	SNR	0	0	true	0	1	813	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	2154	practice_math
+131	prac_solve_math	3	R	SNR	0	0	true	0	1	785	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	2391	practice_math
+131	prac_solve_math	3	R	SNR	0	0	true	0	1	1566	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	2180	practice_math
+131	prac_solve_math	3	R	SNR	0	0	true	0	1	988	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	1898	practice_math
+131	prac_solve_math	3	R	SNR	0	0	false	0	1	1523	practice_math
+131	prac_show_math	3	R	SNR	0	0	n/a	0	0	1387	practice_math
+131	prac_solve_math	3	R	SNR	0	0	false	0	1	1273	practice_math
+131	show_math	2	R	n/a	(3*5) - 2	13	n/a	0	0	5444	practice_combined
+131	solve_math	2	R	n/a	(3*5) - 2	13	false	100	1	3104	practice_combined
+131	show_letter	2	F	n/a	(3*5) - 2	13	n/a	100	0	800	practice_combined
+131	show_math	2	F	n/a	(2*3) - 4	2	n/a	100	0	4073	practice_combined
+131	solve_math	2	F	n/a	(2*3) - 4	2	true	100	1	1131	practice_combined
+131	show_letter	2	T	n/a	(2*3) - 4	2	n/a	100	0	800	practice_combined
+131	recall_letter	2	T	F	(2*3) - 4	2	n/a	100	0	2819	practice_combined
+131	recall_letter	2	T	FT	(2*3) - 4	2	n/a	100	0	820	practice_combined
+131	recall_letter	2	T	FT	(2*3) - 4	2	n/a	100	0	788	practice_combined
+131	letter_feedback	2	T	FT	(2*3) - 4	2	n/a	100	0	1500	practice_combined
+131	show_math	2	T	n/a	(1*9) - 4	5	n/a	100	0	2090	practice_combined
+131	solve_math	2	T	n/a	(1*9) - 4	5	true	100	1	1100	practice_combined
+131	show_letter	2	Y	n/a	(1*9) - 4	5	n/a	100	0	800	practice_combined
+131	show_math	2	Y	n/a	(1*6) + 2	8	n/a	100	0	2717	practice_combined
+131	solve_math	2	Y	n/a	(1*6) + 2	8	true	100	1	1925	practice_combined
+131	show_letter	2	S	n/a	(1*6) + 2	8	n/a	100	0	800	practice_combined
+131	recall_letter	2	S	Y	(1*6) + 2	8	n/a	100	0	1173	practice_combined
+131	recall_letter	2	S	YS	(1*6) + 2	8	n/a	100	0	904	practice_combined
+131	recall_letter	2	S	YS	(1*6) + 2	8	n/a	100	0	868	practice_combined
+131	letter_feedback	2	S	YS	(1*6) + 2	8	n/a	100	0	1500	practice_combined
+131	show_math	2	S	n/a	(4*3) + 9	21	n/a	100	0	2761	practice_combined
+131	solve_math	2	S	n/a	(4*3) + 9	21	false	100	1	1296	practice_combined
+131	show_letter	2	P	n/a	(4*3) + 9	21	n/a	100	0	800	practice_combined
+131	show_math	2	P	n/a	(5*3) + 3	18	n/a	100	0	2840	practice_combined
+131	solve_math	2	P	n/a	(5*3) + 3	18	false	100	1	3500	practice_combined
+131	show_letter	2	J	n/a	(5*3) + 3	18	n/a	100	0	800	practice_combined
+131	recall_letter	2	J	P	(5*3) + 3	18	n/a	100	0	1765	practice_combined
+131	recall_letter	2	J	PJ	(5*3) + 3	18	n/a	100	0	1663	practice_combined
+131	recall_letter	2	J	PJ	(5*3) + 3	18	n/a	100	0	1039	practice_combined
+131	letter_feedback	2	J	PJ	(5*3) + 3	18	n/a	100	0	1500	practice_combined
+131	show_math	6	J	n/a	(4/4) - 1	0	n/a	0	0	2871	experimental
+131	solve_math	6	J	n/a	(4/4) - 1	0	false	100	1	1289	experimental
+131	show_letter	6	T	n/a	(4/4) - 1	0	n/a	100	0	800	experimental
+131	show_math	6	T	n/a	(2*4) - 5	3	n/a	100	0	1787	experimental
+131	solve_math	6	T	n/a	(2*4) - 5	3	true	100	1	1065	experimental
+131	show_letter	6	N	n/a	(2*4) - 5	3	n/a	100	0	800	experimental
+131	show_math	6	N	n/a	(3*3) - 8	1	n/a	100	0	4811	experimental
+131	solve_math	6	N	n/a	(3*3) - 8	1	false	100	1	760	experimental
+131	show_letter	6	L	n/a	(3*3) - 8	1	n/a	100	0	800	experimental
+131	show_math	6	L	n/a	(3/1) + 1	4	n/a	100	0	6263	experimental
+131	solve_math	6	L	n/a	(3/1) + 1	4	true	100	1	1113	experimental
+131	show_letter	6	S	n/a	(3/1) + 1	4	n/a	100	0	800	experimental
+131	show_math	6	S	n/a	(2/2) + 5	6	n/a	100	0	1810	experimental
+131	solve_math	6	S	n/a	(2/2) + 5	6	false	100	1	2319	experimental
+131	show_letter	6	Q	n/a	(2/2) + 5	6	n/a	100	0	800	experimental
+131	show_math	6	Q	n/a	(6*2) - 3	9	n/a	100	0	6719	experimental
+131	solve_math	6	Q	n/a	(6*2) - 3	9	true	100	1	1289	experimental
+131	show_letter	6	J	n/a	(6*2) - 3	9	n/a	100	0	800	experimental
+131	recall_letter	6	J	_	(6*2) - 3	9	n/a	100	0	2282	experimental
+131	recall_letter	6	J	_L	(6*2) - 3	9	n/a	100	0	1904	experimental
+131	recall_letter	6	J	_LQ	(6*2) - 3	9	n/a	100	0	1053	experimental
+131	recall_letter	6	J	_LQJ	(6*2) - 3	9	n/a	100	0	1508	experimental
+131	recall_letter	6	J	_LQJ	(6*2) - 3	9	n/a	100	0	728	experimental
+131	letter_feedback	6	J	_LQJ	(6*2) - 3	9	n/a	100	0	1500	experimental
+131	show_math	7	J	n/a	(3*4) + 6	18	n/a	100	0	3546	experimental
+131	solve_math	7	J	n/a	(3*4) + 6	18	true	100	1	1993	experimental
+131	show_letter	7	Q	n/a	(3*4) + 6	18	n/a	100	0	800	experimental
+131	show_math	7	Q	n/a	(6/2) + 9	12	n/a	100	0	4662	experimental
+131	solve_math	7	Q	n/a	(6/2) + 9	12	false	100	1	1090	experimental
+131	show_letter	7	J	n/a	(6/2) + 9	12	n/a	100	0	800	experimental
+131	show_math	7	J	n/a	(6/1) + 1	7	n/a	100	0	5059	experimental
+131	solve_math	7	J	n/a	(6/1) + 1	7	false	89	0	2318	experimental
+131	show_letter	7	P	n/a	(6/1) + 1	7	n/a	89	0	800	experimental
+131	show_math	7	P	n/a	(3*2) - 4	2	n/a	89	0	6174	experimental
+131	solve_math	7	P	n/a	(3*2) - 4	2	false	90	1	1053	experimental
+131	show_letter	7	T	n/a	(3*2) - 4	2	n/a	90	0	800	experimental
+131	show_math	7	T	n/a	(9/1) + 6	15	n/a	90	0	7924	experimental
+131	show_letter	7	L	n/a	(9/1) + 6	15	n/a	90	0	800	experimental
+131	show_math	7	L	n/a	(8/2) - 2	2	n/a	90	0	3760	experimental
+131	solve_math	7	L	n/a	(8/2) - 2	2	true	83	1	1336	experimental
+131	show_letter	7	Y	n/a	(8/2) - 2	2	n/a	83	0	800	experimental
+131	show_math	7	Y	n/a	(1/1) - 0	1	n/a	83	0	2447	experimental
+131	solve_math	7	Y	n/a	(1/1) - 0	1	false	85	1	1251	experimental
+131	show_letter	7	H	n/a	(1/1) - 0	1	n/a	85	0	800	experimental
+131	recall_letter	7	H	P	(1/1) - 0	1	n/a	85	0	2870	experimental
+131	recall_letter	7	H	P_	(1/1) - 0	1	n/a	85	0	5563	experimental
+131	recall_letter	7	H	P_Q	(1/1) - 0	1	n/a	85	0	1303	experimental
+131	recall_letter	7	H	P_QJ	(1/1) - 0	1	n/a	85	0	1523	experimental
+131	recall_letter	7	H	P_QJ	(1/1) - 0	1	n/a	85	0	1432	experimental
+131	letter_feedback	7	H	P_QJ	(1/1) - 0	1	n/a	85	0	1500	experimental
+131	show_math	7	H	n/a	(5/1) - 2	3	n/a	85	0	7924	experimental
+131	show_letter	7	F	n/a	(5/1) - 2	3	n/a	85	0	800	experimental
+131	show_math	7	F	n/a	(8/1) - 6	2	n/a	85	0	6589	experimental
+131	solve_math	7	F	n/a	(8/1) - 6	2	true	80	1	1588	experimental
+131	show_letter	7	R	n/a	(8/1) - 6	2	n/a	80	0	800	experimental
+131	show_math	7	R	n/a	(7/7) + 1	2	n/a	80	0	2545	experimental
+131	solve_math	7	R	n/a	(7/7) + 1	2	false	81	1	1624	experimental
+131	show_letter	7	Y	n/a	(7/7) + 1	2	n/a	81	0	800	experimental
+131	show_math	7	Y	n/a	(7*2) + 2	16	n/a	81	0	5700	experimental
+131	solve_math	7	Y	n/a	(7*2) + 2	16	true	82	1	1198	experimental
+131	show_letter	7	J	n/a	(7*2) + 2	16	n/a	82	0	800	experimental
+131	show_math	7	J	n/a	(7/1) - 5	2	n/a	82	0	2162	experimental
+131	solve_math	7	J	n/a	(7/1) - 5	2	true	83	1	2561	experimental
+131	show_letter	7	T	n/a	(7/1) - 5	2	n/a	83	0	800	experimental
+131	show_math	7	T	n/a	(1*2) + 4	6	n/a	83	0	3544	experimental
+131	solve_math	7	T	n/a	(1*2) + 4	6	false	84	1	1024	experimental
+131	show_letter	7	H	n/a	(1*2) + 4	6	n/a	84	0	800	experimental
+131	show_math	7	H	n/a	(9/3) + 3	6	n/a	84	0	4308	experimental
+131	solve_math	7	H	n/a	(9/3) + 3	6	false	85	1	957	experimental
+131	show_letter	7	K	n/a	(9/3) + 3	6	n/a	85	0	800	experimental
+131	recall_letter	7	K	_	(9/3) + 3	6	n/a	85	0	2708	experimental
+131	recall_letter	7	K	__	(9/3) + 3	6	n/a	85	0	201	experimental
+131	recall_letter	7	K	___	(9/3) + 3	6	n/a	85	0	234	experimental
+131	recall_letter	7	K	____	(9/3) + 3	6	n/a	85	0	1186	experimental
+131	recall_letter	7	K	_____	(9/3) + 3	6	n/a	85	0	180	experimental
+131	recall_letter	7	K	_____K	(9/3) + 3	6	n/a	85	0	1406	experimental
+131	recall_letter	7	K	_____K	(9/3) + 3	6	n/a	85	0	927	experimental
+131	letter_feedback	7	K	_____K	(9/3) + 3	6	n/a	85	0	1500	experimental
+131	show_math	4	K	n/a	(8*2) + 1	17	n/a	85	0	4289	experimental
+131	solve_math	4	K	n/a	(8*2) + 1	17	true	86	1	1563	experimental
+131	show_letter	4	P	n/a	(8*2) + 1	17	n/a	86	0	800	experimental
+131	show_math	4	P	n/a	(9/9) + 7	8	n/a	86	0	5281	experimental
+131	solve_math	4	P	n/a	(9/9) + 7	8	false	86	1	1508	experimental
+131	show_letter	4	H	n/a	(9/9) + 7	8	n/a	86	0	800	experimental
+131	show_math	4	H	n/a	(2/1) - 2	0	n/a	86	0	6941	experimental
+131	solve_math	4	H	n/a	(2/1) - 2	0	false	87	1	3845	experimental
+131	show_letter	4	J	n/a	(2/1) - 2	0	n/a	87	0	800	experimental
+131	show_math	4	J	n/a	(1*4) + 8	12	n/a	87	0	6111	experimental
+131	solve_math	4	J	n/a	(1*4) + 8	12	true	88	1	1969	experimental
+131	show_letter	4	Y	n/a	(1*4) + 8	12	n/a	88	0	800	experimental
+131	recall_letter	4	Y	P	(1*4) + 8	12	n/a	88	0	3296	experimental
+131	recall_letter	4	Y	PH	(1*4) + 8	12	n/a	88	0	1069	experimental
+131	recall_letter	4	Y	PHJ	(1*4) + 8	12	n/a	88	0	1147	experimental
+131	recall_letter	4	Y	PHJH	(1*4) + 8	12	n/a	88	0	2455	experimental
+131	recall_letter	4	Y	PHJH	(1*4) + 8	12	n/a	88	0	894	experimental
+131	letter_feedback	4	Y	PHJH	(1*4) + 8	12	n/a	88	0	1500	experimental
+131	show_math	5	Y	n/a	(8/8) - 1	0	n/a	88	0	2032	experimental
+131	solve_math	5	Y	n/a	(8/8) - 1	0	true	88	1	1756	experimental
+131	show_letter	5	P	n/a	(8/8) - 1	0	n/a	88	0	800	experimental
+131	show_math	5	P	n/a	(2*7) - 6	8	n/a	88	0	3836	experimental
+131	solve_math	5	P	n/a	(2*7) - 6	8	true	88	1	1040	experimental
+131	show_letter	5	J	n/a	(2*7) - 6	8	n/a	88	0	800	experimental
+131	show_math	5	J	n/a	(4*2) - 5	3	n/a	88	0	4075	experimental
+131	solve_math	5	J	n/a	(4*2) - 5	3	false	89	1	1813	experimental
+131	show_letter	5	T	n/a	(4*2) - 5	3	n/a	89	0	800	experimental
+131	show_math	5	T	n/a	(1*8) + 9	17	n/a	89	0	4193	experimental
+131	solve_math	5	T	n/a	(1*8) + 9	17	false	89	1	1271	experimental
+131	show_letter	5	F	n/a	(1*8) + 9	17	n/a	89	0	800	experimental
+131	show_math	5	F	n/a	(1*7) - 4	3	n/a	89	0	3178	experimental
+131	solve_math	5	F	n/a	(1*7) - 4	3	true	90	1	3152	experimental
+131	show_letter	5	Q	n/a	(1*7) - 4	3	n/a	90	0	800	experimental
+131	recall_letter	5	Q	P	(1*7) - 4	3	n/a	90	0	2479	experimental
+131	recall_letter	5	Q	PJ	(1*7) - 4	3	n/a	90	0	1582	experimental
+131	recall_letter	5	Q	PJ_	(1*7) - 4	3	n/a	90	0	1432	experimental
+131	recall_letter	5	Q	PJ_Q	(1*7) - 4	3	n/a	90	0	2232	experimental
+131	recall_letter	5	Q	PJ_Q	(1*7) - 4	3	n/a	90	0	888	experimental
+131	letter_feedback	5	Q	PJ_Q	(1*7) - 4	3	n/a	90	0	1500	experimental
+131	show_math	5	Q	n/a	(4/2) + 3	5	n/a	90	0	4427	experimental
+131	solve_math	5	Q	n/a	(4/2) + 3	5	false	87	0	1287	experimental
+131	show_letter	5	P	n/a	(4/2) + 3	5	n/a	87	0	800	experimental
+131	show_math	5	P	n/a	(3/3) + 7	8	n/a	87	0	2721	experimental
+131	solve_math	5	P	n/a	(3/3) + 7	8	false	87	1	3705	experimental
+131	show_letter	5	T	n/a	(3/3) + 7	8	n/a	87	0	800	experimental
+131	show_math	5	T	n/a	(6/3) + 9	11	n/a	87	0	3346	experimental
+131	solve_math	5	T	n/a	(6/3) + 9	11	false	88	1	1681	experimental
+131	show_letter	5	H	n/a	(6/3) + 9	11	n/a	88	0	800	experimental
+131	show_math	5	H	n/a	(8/4) + 8	10	n/a	88	0	5187	experimental
+131	solve_math	5	H	n/a	(8/4) + 8	10	false	88	1	1130	experimental
+131	show_letter	5	J	n/a	(8/4) + 8	10	n/a	88	0	800	experimental
+131	show_math	5	J	n/a	(5/5) - 0	1	n/a	88	0	3114	experimental
+131	solve_math	5	J	n/a	(5/5) - 0	1	true	88	1	1483	experimental
+131	show_letter	5	R	n/a	(5/5) - 0	1	n/a	88	0	800	experimental
+131	recall_letter	5	R	P	(5/5) - 0	1	n/a	88	0	1812	experimental
+131	recall_letter	5	R	PJ	(5/5) - 0	1	n/a	88	0	4541	experimental
+131	recall_letter	5	R	PJ_	(5/5) - 0	1	n/a	88	0	1809	experimental
+131	recall_letter	5	R	PJ__	(5/5) - 0	1	n/a	88	0	218	experimental
+131	recall_letter	5	R	PJ__R	(5/5) - 0	1	n/a	88	0	650	experimental
+131	recall_letter	5	R	PJ__R	(5/5) - 0	1	n/a	88	0	569	experimental
+131	letter_feedback	5	R	PJ__R	(5/5) - 0	1	n/a	88	0	1500	experimental
+131	show_math	5	R	n/a	(1*5) + 2	7	n/a	88	0	1738	experimental
+131	solve_math	5	R	n/a	(1*5) + 2	7	false	89	1	1162	experimental
+131	show_letter	5	Q	n/a	(1*5) + 2	7	n/a	89	0	800	experimental
+131	show_math	5	Q	n/a	(2*2) - 2	2	n/a	89	0	2536	experimental
+131	solve_math	5	Q	n/a	(2*2) - 2	2	false	89	1	2784	experimental
+131	show_letter	5	P	n/a	(2*2) - 2	2	n/a	89	0	800	experimental
+131	show_math	5	P	n/a	(5*2) - 2	8	n/a	89	0	1181	experimental
+131	solve_math	5	P	n/a	(5*2) - 2	8	false	89	1	1939	experimental
+131	show_letter	5	R	n/a	(5*2) - 2	8	n/a	89	0	800	experimental
+131	show_math	5	R	n/a	(6/6) - 1	0	n/a	89	0	3420	experimental
+131	solve_math	5	R	n/a	(6/6) - 1	0	true	89	1	1784	experimental
+131	show_letter	5	H	n/a	(6/6) - 1	0	n/a	89	0	800	experimental
+131	show_math	5	H	n/a	(2*5) + 9	19	n/a	89	0	3741	experimental
+131	solve_math	5	H	n/a	(2*5) + 9	19	true	90	1	1197	experimental
+131	show_letter	5	S	n/a	(2*5) + 9	19	n/a	90	0	800	experimental
+131	recall_letter	5	S	_	(2*5) + 9	19	n/a	90	0	1970	experimental
+131	recall_letter	5	S	__	(2*5) + 9	19	n/a	90	0	77	experimental
+131	recall_letter	5	S	___	(2*5) + 9	19	n/a	90	0	219	experimental
+131	recall_letter	5	S	___S	(2*5) + 9	19	n/a	90	0	1867	experimental
+131	recall_letter	5	S	___S	(2*5) + 9	19	n/a	90	0	1001	experimental
+131	letter_feedback	5	S	___S	(2*5) + 9	19	n/a	90	0	1500	experimental
+131	show_math	4	S	n/a	(4/1) + 4	8	n/a	90	0	7924	experimental
+131	show_letter	4	P	n/a	(4/1) + 4	8	n/a	90	0	800	experimental
+131	show_math	4	P	n/a	(1*3) + 4	7	n/a	90	0	3536	experimental
+131	solve_math	4	P	n/a	(1*3) + 4	7	true	88	1	3935	experimental
+131	show_letter	4	T	n/a	(1*3) + 4	7	n/a	88	0	800	experimental
+131	show_math	4	T	n/a	(2*6) - 1	11	n/a	88	0	4751	experimental
+131	solve_math	4	T	n/a	(2*6) - 1	11	true	88	1	2247	experimental
+131	show_letter	4	H	n/a	(2*6) - 1	11	n/a	88	0	800	experimental
+131	show_math	4	H	n/a	(7/1) - 3	4	n/a	88	0	2218	experimental
+131	solve_math	4	H	n/a	(7/1) - 3	4	true	88	1	639	experimental
+131	show_letter	4	S	n/a	(7/1) - 3	4	n/a	88	0	800	experimental
+131	recall_letter	4	S	_	(7/1) - 3	4	n/a	88	0	2042	experimental
+131	recall_letter	4	S	__	(7/1) - 3	4	n/a	88	0	145	experimental
+131	recall_letter	4	S	___	(7/1) - 3	4	n/a	88	0	132	experimental
+131	recall_letter	4	S	___S	(7/1) - 3	4	n/a	88	0	424	experimental
+131	recall_letter	4	S	___S	(7/1) - 3	4	n/a	88	0	840	experimental
+131	letter_feedback	4	S	___S	(7/1) - 3	4	n/a	88	0	1500	experimental
+131	show_math	6	S	n/a	(3*3) + 8	17	n/a	88	0	2942	experimental
+131	solve_math	6	S	n/a	(3*3) + 8	17	false	89	1	1158	experimental
+131	show_letter	6	H	n/a	(3*3) + 8	17	n/a	89	0	800	experimental
+131	show_math	6	H	n/a	(5*3) + 6	21	n/a	89	0	2628	experimental
+131	solve_math	6	H	n/a	(5*3) + 6	21	true	89	1	1440	experimental
+131	show_letter	6	K	n/a	(5*3) + 6	21	n/a	89	0	800	experimental
+131	show_math	6	K	n/a	(6/3) - 0	2	n/a	89	0	4516	experimental
+131	solve_math	6	K	n/a	(6/3) - 0	2	false	89	1	1460	experimental
+131	show_letter	6	S	n/a	(6/3) - 0	2	n/a	89	0	800	experimental
+131	show_math	6	S	n/a	(3/1) - 1	2	n/a	89	0	2997	experimental
+131	solve_math	6	S	n/a	(3/1) - 1	2	false	89	1	675	experimental
+131	show_letter	6	P	n/a	(3/1) - 1	2	n/a	89	0	800	experimental
+131	show_math	6	P	n/a	(4/2) - 2	0	n/a	89	0	2126	experimental
+131	solve_math	6	P	n/a	(4/2) - 2	0	true	90	1	1166	experimental
+131	show_letter	6	J	n/a	(4/2) - 2	0	n/a	90	0	800	experimental
+131	show_math	6	J	n/a	(2*7) + 4	18	n/a	90	0	4468	experimental
+131	solve_math	6	J	n/a	(2*7) + 4	18	true	90	1	2567	experimental
+131	show_letter	6	R	n/a	(2*7) + 4	18	n/a	90	0	800	experimental
+131	recall_letter	6	R	H	(2*7) + 4	18	n/a	90	0	2654	experimental
+131	recall_letter	6	R	HK	(2*7) + 4	18	n/a	90	0	837	experimental
+131	recall_letter	6	R	HKS	(2*7) + 4	18	n/a	90	0	756	experimental
+131	recall_letter	6	R	HKS_	(2*7) + 4	18	n/a	90	0	870	experimental
+131	recall_letter	6	R	HKS_R	(2*7) + 4	18	n/a	90	0	6333	experimental
+131	recall_letter	6	R	HKS_R	(2*7) + 4	18	n/a	90	0	937	experimental
+131	letter_feedback	6	R	HKS_R	(2*7) + 4	18	n/a	90	0	1500	experimental
+131	show_math	6	R	n/a	(2*3) + 5	11	n/a	90	0	5667	experimental
+131	solve_math	6	R	n/a	(2*3) + 5	11	false	90	1	1685	experimental
+131	show_letter	6	Q	n/a	(2*3) + 5	11	n/a	90	0	800	experimental
+131	show_math	6	Q	n/a	(3*5) + 2	17	n/a	90	0	2503	experimental
+131	solve_math	6	Q	n/a	(3*5) + 2	17	true	90	1	1408	experimental
+131	show_letter	6	L	n/a	(3*5) + 2	17	n/a	90	0	800	experimental
+131	show_math	6	L	n/a	(1*7) - 3	4	n/a	90	0	2500	experimental
+131	solve_math	6	L	n/a	(1*7) - 3	4	true	90	1	1022	experimental
+131	show_letter	6	K	n/a	(1*7) - 3	4	n/a	90	0	800	experimental
+131	show_math	6	K	n/a	(3*4) - 6	6	n/a	90	0	1818	experimental
+131	solve_math	6	K	n/a	(3*4) - 6	6	false	91	1	926	experimental
+131	show_letter	6	F	n/a	(3*4) - 6	6	n/a	91	0	800	experimental
+131	show_math	6	F	n/a	(1*5) - 5	0	n/a	91	0	2182	experimental
+131	solve_math	6	F	n/a	(1*5) - 5	0	false	91	1	1260	experimental
+131	show_letter	6	S	n/a	(1*5) - 5	0	n/a	91	0	800	experimental
+131	show_math	6	S	n/a	(5/5) + 3	4	n/a	91	0	4616	experimental
+131	solve_math	6	S	n/a	(5/5) + 3	4	false	91	1	2285	experimental
+131	show_letter	6	Y	n/a	(5/5) + 3	4	n/a	91	0	800	experimental
+131	recall_letter	6	Y	_	(5/5) + 3	4	n/a	91	0	1974	experimental
+131	recall_letter	6	Y	__	(5/5) + 3	4	n/a	91	0	41	experimental
+131	recall_letter	6	Y	___	(5/5) + 3	4	n/a	91	0	48	experimental
+131	recall_letter	6	Y	____	(5/5) + 3	4	n/a	91	0	2359	experimental
+131	recall_letter	6	Y	____Y	(5/5) + 3	4	n/a	91	0	642	experimental
+131	recall_letter	6	Y	____Y	(5/5) + 3	4	n/a	91	0	553	experimental
+131	letter_feedback	6	Y	____Y	(5/5) + 3	4	n/a	91	0	1500	experimental
+131	show_math	3	Y	n/a	(4*2) + 4	12	n/a	91	0	4714	experimental
+131	solve_math	3	Y	n/a	(4*2) + 4	12	true	91	1	907	experimental
+131	show_letter	3	K	n/a	(4*2) + 4	12	n/a	91	0	800	experimental
+131	show_math	3	K	n/a	(2/1) - 1	1	n/a	91	0	2988	experimental
+131	solve_math	3	K	n/a	(2/1) - 1	1	false	91	1	1874	experimental
+131	show_letter	3	L	n/a	(2/1) - 1	1	n/a	91	0	800	experimental
+131	show_math	3	L	n/a	(4/4) + 7	8	n/a	91	0	7924	experimental
+131	show_letter	3	T	n/a	(4/4) + 7	8	n/a	91	0	800	experimental
+131	recall_letter	3	T	K	(4/4) + 7	8	n/a	91	0	2149	experimental
+131	recall_letter	3	T	KL	(4/4) + 7	8	n/a	91	0	665	experimental
+131	recall_letter	3	T	KLT	(4/4) + 7	8	n/a	91	0	608	experimental
+131	recall_letter	3	T	KLT	(4/4) + 7	8	n/a	91	0	856	experimental
+131	letter_feedback	3	T	KLT	(4/4) + 7	8	n/a	91	0	1500	experimental
+131	show_math	3	T	n/a	(1*8) + 9	17	n/a	91	0	3765	experimental
+131	solve_math	3	T	n/a	(1*8) + 9	17	true	90	1	4428	experimental
+131	show_letter	3	R	n/a	(1*8) + 9	17	n/a	90	0	800	experimental
+131	show_math	3	R	n/a	(6*2) - 1	11	n/a	90	0	3287	experimental
+131	solve_math	3	R	n/a	(6*2) - 1	11	false	90	1	1257	experimental
+131	show_letter	3	K	n/a	(6*2) - 1	11	n/a	90	0	800	experimental
+131	show_math	3	K	n/a	(1*3) - 3	0	n/a	90	0	2051	experimental
+131	solve_math	3	K	n/a	(1*3) - 3	0	true	90	1	1223	experimental
+131	show_letter	3	Q	n/a	(1*3) - 3	0	n/a	90	0	800	experimental
+131	recall_letter	3	Q	_	(1*3) - 3	0	n/a	90	0	3427	experimental
+131	recall_letter	3	Q	__	(1*3) - 3	0	n/a	90	0	51	experimental
+131	recall_letter	3	Q	__Q	(1*3) - 3	0	n/a	90	0	443	experimental
+131	recall_letter	3	Q	n/a	(1*3) - 3	0	n/a	90	0	2146	experimental
+131	recall_letter	3	Q	n/a	(1*3) - 3	0	n/a	90	0	78	experimental
+131	recall_letter	3	Q	_	(1*3) - 3	0	n/a	90	0	972	experimental
+131	recall_letter	3	Q	_L	(1*3) - 3	0	n/a	90	0	918	experimental
+131	recall_letter	3	Q	_LQ	(1*3) - 3	0	n/a	90	0	570	experimental
+131	recall_letter	3	Q	_LQ	(1*3) - 3	0	n/a	90	0	796	experimental
+131	letter_feedback	3	Q	_LQ	(1*3) - 3	0	n/a	90	0	1500	experimental
+131	show_math	7	Q	n/a	(8/2) - 2	2	n/a	90	0	3642	experimental
+131	solve_math	7	Q	n/a	(8/2) - 2	2	false	90	1	1062	experimental
+131	show_letter	7	R	n/a	(8/2) - 2	2	n/a	90	0	800	experimental
+131	show_math	7	R	n/a	(1*4) - 3	1	n/a	90	0	1952	experimental
+131	solve_math	7	R	n/a	(1*4) - 3	1	false	90	1	1935	experimental
+131	show_letter	7	L	n/a	(1*4) - 3	1	n/a	90	0	800	experimental
+131	show_math	7	L	n/a	(9/9) + 8	9	n/a	90	0	3582	experimental
+131	solve_math	7	L	n/a	(9/9) + 8	9	true	91	1	2420	experimental
+131	show_letter	7	J	n/a	(9/9) + 8	9	n/a	91	0	800	experimental
+131	show_math	7	J	n/a	(2*6) - 5	7	n/a	91	0	4513	experimental
+131	solve_math	7	J	n/a	(2*6) - 5	7	true	91	1	3353	experimental
+131	show_letter	7	S	n/a	(2*6) - 5	7	n/a	91	0	800	experimental
+131	show_math	7	S	n/a	(2*5) + 1	11	n/a	91	0	5400	experimental
+131	solve_math	7	S	n/a	(2*5) + 1	11	false	91	1	1254	experimental
+131	show_letter	7	T	n/a	(2*5) + 1	11	n/a	91	0	800	experimental
+131	show_math	7	T	n/a	(4*3) - 4	8	n/a	91	0	2553	experimental
+131	solve_math	7	T	n/a	(4*3) - 4	8	true	91	1	3456	experimental
+131	show_letter	7	Q	n/a	(4*3) - 4	8	n/a	91	0	800	experimental
+131	show_math	7	Q	n/a	(3/3) - 1	0	n/a	91	0	2659	experimental
+131	solve_math	7	Q	n/a	(3/3) - 1	0	true	90	0	1918	experimental
+131	show_letter	7	P	n/a	(3/3) - 1	0	n/a	90	0	800	experimental
+131	recall_letter	7	P	_	(3/3) - 1	0	n/a	90	0	2254	experimental
+131	recall_letter	7	P	__	(3/3) - 1	0	n/a	90	0	77	experimental
+131	recall_letter	7	P	___	(3/3) - 1	0	n/a	90	0	435	experimental
+131	recall_letter	7	P	____	(3/3) - 1	0	n/a	90	0	875	experimental
+131	recall_letter	7	P	____P	(3/3) - 1	0	n/a	90	0	393	experimental
+131	recall_letter	7	P	____P	(3/3) - 1	0	n/a	90	0	562	experimental
+131	letter_feedback	7	P	____P	(3/3) - 1	0	n/a	90	0	1500	experimental
+131	show_math	4	P	n/a	(2/2) + 2	3	n/a	90	0	2530	experimental
+131	solve_math	4	P	n/a	(2/2) + 2	3	true	88	0	1146	experimental
+131	show_letter	4	S	n/a	(2/2) + 2	3	n/a	88	0	800	experimental
+131	show_math	4	S	n/a	(8*2) - 3	13	n/a	88	0	2065	experimental
+131	solve_math	4	S	n/a	(8*2) - 3	13	true	89	1	947	experimental
+131	show_letter	4	L	n/a	(8*2) - 3	13	n/a	89	0	800	experimental
+131	show_math	4	L	n/a	(9/3) - 1	2	n/a	89	0	4250	experimental
+131	solve_math	4	L	n/a	(9/3) - 1	2	false	89	1	1678	experimental
+131	show_letter	4	P	n/a	(9/3) - 1	2	n/a	89	0	800	experimental
+131	show_math	4	P	n/a	(7*2) + 5	19	n/a	89	0	5272	experimental
+131	solve_math	4	P	n/a	(7*2) + 5	19	true	89	1	3234	experimental
+131	show_letter	4	F	n/a	(7*2) + 5	19	n/a	89	0	800	experimental
+131	recall_letter	4	F	_	(7*2) + 5	19	n/a	89	0	4510	experimental
+131	recall_letter	4	F	__	(7*2) + 5	19	n/a	89	0	67	experimental
+131	recall_letter	4	F	___	(7*2) + 5	19	n/a	89	0	74	experimental
+131	recall_letter	4	F	____	(7*2) + 5	19	n/a	89	0	904	experimental
+131	recall_letter	4	F	____P	(7*2) + 5	19	n/a	89	0	612	experimental
+131	recall_letter	4	F	____P	(7*2) + 5	19	n/a	89	0	773	experimental
+131	letter_feedback	4	F	____P	(7*2) + 5	19	n/a	89	0	1500	experimental
+131	show_math	3	F	n/a	(3*2) - 6	0	n/a	89	0	5861	experimental
+131	solve_math	3	F	n/a	(3*2) - 6	0	true	89	1	1144	experimental
+131	show_letter	3	Q	n/a	(3*2) - 6	0	n/a	89	0	800	experimental
+131	show_math	3	Q	n/a	(1*6) - 3	3	n/a	89	0	4671	experimental
+131	solve_math	3	Q	n/a	(1*6) - 3	3	false	89	1	1210	experimental
+131	show_letter	3	Y	n/a	(1*6) - 3	3	n/a	89	0	800	experimental
+131	show_math	3	Y	n/a	(6/1) + 2	8	n/a	89	0	7774	experimental
+131	solve_math	3	Y	n/a	(6/1) + 2	8	false	89	1	2916	experimental
+131	show_letter	3	F	n/a	(6/1) + 2	8	n/a	89	0	800	experimental
+131	recall_letter	3	F	P	(6/1) + 2	8	n/a	89	0	2501	experimental
+131	recall_letter	3	F	PQ	(6/1) + 2	8	n/a	89	0	1283	experimental
+131	recall_letter	3	F	PQS	(6/1) + 2	8	n/a	89	0	873	experimental
+131	recall_letter	3	F	PQS	(6/1) + 2	8	n/a	89	0	831	experimental
+131	letter_feedback	3	F	PQS	(6/1) + 2	8	n/a	89	0	1500	experimental

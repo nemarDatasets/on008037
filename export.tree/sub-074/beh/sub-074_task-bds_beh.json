@@ -1,0 +1,45 @@
+{
+  "trial_index": {
+    "Description": "1-based row index in the original Inquisit raw event recording. Practice events are excluded from this BIDS TSV, so indices may start above 1. The terminal b_exit row also has an index. This is not a count of experimental trials."
+  },
+  "blockcode": {
+    "Description": "Original Inquisit block label. Recorded experimental task and terminal summary events belong to backward_block."
+  },
+  "trialcode": {
+    "Description": "Original Inquisit event label. b_trial2, b_trial3, etc. indicate experimental digit-recall trials; b_exit is a terminal summary event, not an additional experimental trial.",
+    "Note": "To analyse individual trials, select trialcode matching b_trial followed by the span length; exclude b_exit."
+  },
+  "span_length": {
+    "Description": "Number of digits shown in the current sequence (adaptive working-memory load). The terminal b_exit event repeats the last recorded span length rather than representing another trial.",
+    "Units": "digits"
+  },
+  "stimulus": {
+    "Description": "Digit sequence presented on the corresponding trial (original Inquisit values.sequence). The b_exit event may retain the preceding sequence."
+  },
+  "correct_response": {
+    "Description": "Expected response: the presented digit sequence in reverse order (original Inquisit values.correctSolution)."
+  },
+  "response": {
+    "Description": "Digit sequence entered by the participant (original Inquisit values.proposedSolution). For completed experimental trials, exact string equality with correct_response identifies correct serial recall."
+  },
+  "error_count": {
+    "Description": "Original Inquisit values.con_errorcount: state of consecutive errors at the current digit-span level (typically 0, 1, or 2), used in the adaptive staircase. It resets when the span level changes and its recorded value is not necessarily a trial-wise correctness indicator. It is NOT a count of incorrectly recalled digits or a digit-by-digit mismatch score.",
+    "Units": "consecutive errors"
+  },
+  "mean_length": {
+    "Description": "Original Inquisit values.ML: running maximum digit-sequence length recalled correctly up to the recorded event. The last value is the participant's maximum correctly recalled backward span. Despite the column name, this is NOT a mean or average.",
+    "Units": "digits"
+  },
+  "mean_span": {
+    "Description": "Original Inquisit values.MS: estimated backward digit span expected to be recalled correctly on 50% of attempts, based on performance across the 14 experimental trials. The final estimate is stored on the terminal b_exit row; preceding values may be 0 before computation. This is NOT the arithmetic mean sequence length.",
+    "Units": "digits"
+  },
+  "TaskName": "BackwardsDigitSpan",
+  "Instructions": "Recall each presented sequence in reverse order by clicking digits.",
+  "SamplingFrequency": null,
+  "ReferencesAndLinks": [
+    "Woods et al., 2011"
+  ],
+  "TaskDescription": "Adaptive backwards digit span task (Inquisit 5, Woods et al. procedure). Participants recalled visually presented digit sequences in reverse order. After practice, the test comprised 14 experimental trials with span length adapted to performance: correct responses advanced to higher loads, while consecutive errors could reduce the load. Practice events are not included in these behavioural TSV files. Each complete recording contains 14 experimental b_trial events followed by one b_exit terminal summary event (15 rows total); b_exit must be excluded from trial-level analysis. The final maximum correctly recalled span is stored in mean_length (Inquisit ML), and the final estimated 50%-correct span in mean_span (Inquisit MS).",
+  "TrialScoringNote": "Trial-level recall correctness is determined by exact equality of response and correct_response for b_trial events; error_count is the consecutive-error staircase state, not an accuracy label. Use b_exit to obtain the final mean_length (ML) and mean_span (MS)."
+}

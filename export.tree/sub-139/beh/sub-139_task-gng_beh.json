@@ -1,0 +1,60 @@
+{
+  "TaskName": "Go/No-Go",
+  "Instructions": "Press the spacebar for W, Y, or Z; withhold response for X.",
+  "trial": {
+    "Description": "Sequential trial number (1-240)."
+  },
+  "blockcode": {
+    "Description": "Original Inquisit block label."
+  },
+  "trialcode": {
+    "Description": "Original Inquisit trial identifier. The name horizontalcue_nogo refers to W, which is functionally a Go target.",
+    "Levels": {
+      "verticalcue_go": "Y: Go",
+      "verticalcue_nogo": "X: No-Go",
+      "horizontalcue_go": "Z: Go",
+      "horizontalcue_nogo": "W: Go"
+    }
+  },
+  "target_letter": {
+    "Description": "Target letter presented during the trial.",
+    "Levels": {
+      "W": "Go",
+      "X": "No-Go",
+      "Y": "Go",
+      "Z": "Go"
+    }
+  },
+  "original_condition": {
+    "Description": "Legacy condition classification from the previous BIDS export. The W target was incorrectly classified as No-Go. Retained for traceability."
+  },
+  "condition": {
+    "Description": "Corrected response-inhibition condition: Go for W, Y, and Z; No-Go for X.",
+    "Levels": {
+      "go": "W, Y, Z: response required",
+      "nogo": "X: response withheld"
+    }
+  },
+  "response_key": {
+    "Description": "Original recorded response code. 57 = spacebar; 0 = no response."
+  },
+  "response_time": {
+    "Description": "Original response latency in seconds. On trials without a response, the recorded value of 0.75 s represents the response timeout rather than an observed reaction time.",
+    "Units": "s"
+  },
+  "correct": {
+    "Description": "Original Inquisit accuracy indicator, validated against actual response rules. 1 = correct; 0 = incorrect."
+  },
+  "original_commission_error": {
+    "Description": "Uncorrected commission-error indicator from the previous BIDS export. Retained for traceability; not recommended for behavioural analyses."
+  },
+  "commission_error": {
+    "Description": "Corrected commission-error indicator. 1 = spacebar response to X; 0 = no commission error."
+  },
+  "original_omission_error": {
+    "Description": "Uncorrected omission-error indicator from the previous BIDS export. Retained for traceability; not recommended for behavioural analyses."
+  },
+  "omission_error": {
+    "Description": "Corrected omission-error indicator. 1 = no response to W, Y, or Z; 0 = no omission error."
+  }
+}

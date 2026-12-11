@@ -1,0 +1,51 @@
+{
+  "trial": {
+    "Description": "One-based index of the 130 experimental trials (practice excluded)."
+  },
+  "stim": {
+    "Description": "Uppercase letter (A-J) presented on the current trial."
+  },
+  "response": {
+    "Description": "Binary keypress indicator: 1 = participant pressed a key; 0 = no keypress recorded.",
+    "Levels": [
+      {
+        "value": 0,
+        "label": "no"
+      },
+      {
+        "value": 1,
+        "label": "yes"
+      }
+    ]
+  },
+  "target": {
+    "Description": "Two-back match indicator: 1 = the current letter matches the letter two trials earlier; 0 = non-target (including trials 1 and 2).",
+    "Levels": [
+      {
+        "value": 0,
+        "label": "non-target"
+      },
+      {
+        "value": 1,
+        "label": "target"
+      }
+    ]
+  },
+  "correctness": {
+    "Description": "Binary task accuracy: 1 = response to a target or withholding response on a non-target; 0 = miss or false alarm.",
+    "Levels": [
+      {
+        "value": 0,
+        "label": "incorrect"
+      },
+      {
+        "value": 1,
+        "label": "correct"
+      }
+    ]
+  },
+  "rt": {
+    "Description": "Reaction time for a recorded keypress, copied from the original PsychoPy resp.rt field; missing (n/a) when no keypress was recorded.",
+    "Units": "s"
+  }
+}
