@@ -1,34 +1,41 @@
 {
-    "Name": "The neural dynamics of working memory and transcranial magnetic stimulation",
-    "BIDSVersion": "1.11.1",
-    "DatasetType": "raw",
-    "License": "CC0",
-    "Authors": [
-        "Mana Biabani",
-        "Nigel C. Rogasch"
-    ],
-    "Keywords": [
-        "EEG",
-        "TMS-EEG",
-        "working memory",
-        "transcranial magnetic stimulation",
-        "BIDS",
-        "NIBS-BIDS"
-    ],
-    "EthicsApprovals": [
-        "12723"
-    ],
-    "GeneratedBy": [
-        {
-            "Name": "convert_TMS_EEG_to_BIDS_noNIBSfolder_V2",
-            "Version": "3.1",
-            "Description": "MATLAB converter for TMS-EEG EEGLAB data into BIDS EEG with NIBS metadata stored in eeg/."
-        }
-    ],
-    "Funding": [
-        "DP170100738",
-        "DE180100741",
-        "FT210100694"
-    ],
-    "DatasetDOI": "doi:10.18112/openneuro.ds008037.v1.0.2"
+  "Name": "The neural dynamics of working memory and transcranial magnetic stimulation",
+  "BIDSVersion": "1.11.1",
+  "DatasetType": "raw",
+  "License": "CC0",
+  "Authors": [
+    "Mana Biabani",
+    "Nigel C. Rogasch"
+  ],
+  "Keywords": [
+    "EEG",
+    "TMS-EEG",
+    "working memory",
+    "transcranial magnetic stimulation",
+    "BIDS",
+    "NIBS-BIDS"
+  ],
+  "EthicsApprovals": [
+    "12723"
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "convert_TMS_EEG_to_BIDS_noNIBSfolder_V2",
+      "Version": "3.1",
+      "Description": "MATLAB converter for TMS-EEG EEGLAB data into BIDS EEG with NIBS metadata stored in eeg/."
+    }
+  ],
+  "Funding": [
+    "DP170100738",
+    "DE180100741",
+    "FT210100694"
+  ],
+  "DatasetDOI": "doi:10.18112/openneuro.ds008037.v1.0.2",
+  "SourceDatasets": [
+    {
+      "DOI": "doi:10.18112/openneuro.ds008037.v1.0.2",
+      "URL": "https://openneuro.org/datasets/ds008037/versions/1.0.2",
+      "Version": "1.0.2"
+    }
+  ]
 }
