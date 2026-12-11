@@ -6,3 +6,4 @@ conversion_log_tmseeg.tsv
 conversion_log_taskeeg.tsv
 conversion_log_resteeg.tsv
 .gitattributes
+.nemar/
