@@ -30,12 +30,13 @@
     "DE180100741",
     "FT210100694"
   ],
-  "DatasetDOI": "doi:10.18112/openneuro.ds008037.v1.0.2",
+  "DatasetDOI": "10.82901/nemar.on008037",
   "SourceDatasets": [
     {
       "DOI": "doi:10.18112/openneuro.ds008037.v1.0.2",
       "URL": "https://openneuro.org/datasets/ds008037/versions/1.0.2",
       "Version": "1.0.2"
     }
-  ]
+  ],
+  "Version": "1.0.0"
 }
