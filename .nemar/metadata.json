@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "The neural dynamics of working memory and transcranial magnetic stimulation",
-  "description": "This dataset contains behavioural, resting-state EEG, working-memory EEG, and combined transcranial magnetic stimulation (TMS)-EEG recordings from healthy adult participants. It is organised according to BIDS with NIBS metadata and supports investigation of the neural dynamics of working memory and their interaction with TMS.",
+  "description": "This dataset contains behavioural, resting-state EEG, working-memory EEG, and combined transcranial magnetic stimulation (TMS)-EEG recordings from healthy adult participants. It is organised according to BIDS, with NIBS metadata stored alongside the EEG data. The recordings support investigation of the neural dynamics of working memory and their interaction with TMS.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -77,5 +77,5 @@
     ".tsv",
     ".yml"
   ],
-  "source_hash": "e4906ad40185c2cbf861968480bec8f4cddd7f9d65a9af9a6170e3ba1743b263"
+  "source_hash": "a1b5f1d9dee6efe8963c9a9cc71a32bcd14f8e154f780c852f93003b446214f1"
 }
