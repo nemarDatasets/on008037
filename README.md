@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.on008037-blue)](https://doi.org/10.82901/nemar.on008037)
+
 This dataset contains behavioural, resting-state EEG, working-memory EEG, and TMS-EEG data from healthy adult participants.
 
 The dataset includes behavioural task files and EEG data organised according to the Brain Imaging Data Structure (BIDS). Tasks include resting state, working memory, TMS-EEG, and cognitive/behavioural tasks.
